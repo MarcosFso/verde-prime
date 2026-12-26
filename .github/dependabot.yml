@@ -18,6 +18,9 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # A 0.14 muda o layout dos PDFs (ficha passa de 2 para 3 páginas; recibo de 1 para 2).
+      - dependency-name: "html2pdf.js"
+        versions: [">=0.11.0"]
 
   - package-ecosystem: "github-actions"
     directory: "/"
